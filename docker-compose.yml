@@ -1,0 +1,32 @@
+# Local PostgreSQL + Redis. All data stays in Docker volumes on this computer.
+services:
+  postgres:
+    image: postgres:16
+    container_name: mm_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: mm_user
+      POSTGRES_PASSWORD: mm_password
+      POSTGRES_DB: meeting_minutes
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mm_user -d meeting_minutes"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7
+    container_name: mm_redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redisdata:/data
+
+volumes:
+  pgdata:
+  redisdata:
