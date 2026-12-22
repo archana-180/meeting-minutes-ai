@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+storage/audio/*
+storage/exports/*
+storage/models/*
+!storage/**/.gitkeep
+node_modules/
+dist/
+*.egg-info/
+.pytest_cache/
