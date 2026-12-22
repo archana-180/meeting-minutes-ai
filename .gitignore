@@ -20,3 +20,5 @@ storage/exports/*
 storage/models/*
 storage/work/*
 !storage/**/.gitkeep
+
+sample data/*.mp3
