@@ -1,4 +1,5 @@
-# Development progress
+
+# Development Progress
 
 - [x] Phase 1: Architecture and design (documentation/architecture.md)
 - [x] Phase 2: Project structure and environment (setup.bat, scripts/check_env.py, docker-compose.yml)
@@ -16,10 +17,8 @@
 - [x] Phase 14: Automated tests (tests/, 26 tests)
 - [x] Phase 15: Documentation (README.md, documentation/)
 
-## Verification status
-Verified automatically in the build environment: API, auth, upload, queue failure handling, editing, speaker rename,
-PDF/DOCX export, alignment logic, extraction parsing, pipeline orchestration/checkpoint resume, frontend production build.
+## Verification Status
 
-NOT verifiable in the build environment (no GPU, no model downloads): real inference by Whisper, pyannote, the
-summarisation model and the extraction LLM, and running against a real PostgreSQL/Redis. Test these on your machine
-with `scripts/download_models.py` and `scripts/pipeline_cli.py` (see README).
+Verified automatically in the build environment: API, auth, upload, queue failure handling, editing, speaker rename, PDF/DOCX export, alignment logic, extraction parsing, pipeline orchestration/checkpoint resume, frontend production build.
+
+Not verifiable in the build environment (no GPU, no model downloads): real inference by Whisper, pyannote, the summarisation model and the extraction LLM, and running against a real PostgreSQL/Redis. Test these on your machine with `scripts/download_models.py` and `scripts/pipeline_cli.py` (see README).

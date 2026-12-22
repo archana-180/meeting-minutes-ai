@@ -1,4 +1,6 @@
+
 # Local PostgreSQL + Redis. All data stays in Docker volumes on this computer.
+
 services:
   postgres:
     image: postgres:16
@@ -30,3 +32,4 @@ services:
 volumes:
   pgdata:
   redisdata:
+
